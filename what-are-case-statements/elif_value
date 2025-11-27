@@ -1,0 +1,12 @@
+#!/bin/bash
+
+read -p "Enter a number: " n
+if ((n>=1 && n<=100)); then
+    echo "Your number is within the range 1 to 100"
+elif ((n>=100 && n<=200)); then 
+    echo "Your number is within the range 100 to 200"
+elif [[ $n =~ ^[0-9a-zA-Z0-9]+$ ]]; then
+    echo "AlphaNumeric characters are not allowed"
+else
+    echo "Number is to large try again"
+fi

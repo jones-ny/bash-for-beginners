@@ -1,0 +1,9 @@
+#!/bin/bash
+
+# Welcome to your first Bash Script
+
+nicky='newbie'
+location=$(pwd)
+echo "Hello $nicky, Welcome to Bash World!"
+echo "Bash: Where are you?"
+echo "$nicky says : $location"
