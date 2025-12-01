@@ -1,0 +1,3 @@
+- This project will use the popular Hello World Program
+- But this time we will mix it up with the program greeting you appropriately based on the time of the day.
+- As well as the Greeting being specialized
